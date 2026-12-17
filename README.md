@@ -2,6 +2,15 @@
 
 Engenheiro de computação na [Acesso Equipamentos](https://acessoequipamentos.com.br). Trabalho em sistemas de locação, operação de campo e automação.
 
+## Estrutura pública
+
+Mapas de organização, sem dados, textos ou credenciais.
+
+- [Site](https://github.com/Agu1lar/estrutura-site)
+- [Atendimento](https://github.com/Agu1lar/estrutura-chatwoot)
+- [Ponto](https://github.com/Agu1lar/estrutura-ponto)
+- [Automações](https://github.com/Agu1lar/estrutura-automacoes)
+
 ## Projetos
 
 - [Site Acesso Equipamentos](https://github.com/Agu1lar/Site-Acesso-Equipamentos) — catálogo, orçamento por WhatsApp e painel de leads.
