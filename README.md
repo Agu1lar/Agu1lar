@@ -18,7 +18,7 @@ Mapas de organização, sem dados, textos ou credenciais.
 - [PHYLUM](https://github.com/Agu1lar/PHYLUM) — agente local no Windows, com aprovação antes de ações sensíveis.
 - [Projeto RAPK](https://github.com/Agu1lar/ProjetoRAPK) — relatórios de manutenção e certificados em PDF.
 - [Classificador de Fichas](https://github.com/Agu1lar/Classificador-de-Fichas) — organiza documentos de contrato por OCR.
-- [Plataforma tesoura](https://github.com/Agu1lar/Sistema-de-seguran-a-contra-esmagamento---Plataforma-Tesoura-prototipo-) — protótipo de sensores e alerta no cesto de uma tesoura.
+- [Plataforma tesoura](https://github.com/Agu1lar/plataforma-tesoura) — protótipo de sensores e alerta no cesto de uma tesoura.
 
 ## Contato
 
