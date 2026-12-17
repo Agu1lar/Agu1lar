@@ -1,24 +1,28 @@
 # José Aguilar
 
-Engenheiro de computação na [Acesso Equipamentos](https://acessoequipamentos.com.br). Trabalho em sistemas de locação, operação de campo e automação.
+Construo o sistema da [Acesso Equipamentos](https://acessoequipamentos.com.br): do orçamento no site ao contrato, à manutenção em campo e ao ponto.
 
-## Estrutura pública
+Empresa desde **2013**. **6 categorias** no catálogo público. Equipe com mais de **20 anos** no setor de locação, em Belo Horizonte e região.
 
-Mapas de organização, sem dados, textos ou credenciais.
+![Catálogo da Acesso Equipamentos no ar](https://github.com/Agu1lar/acesso-institucional/raw/main/midia/home-hero.jpg)
 
-- [Site](https://github.com/Agu1lar/estrutura-site)
-- [Atendimento](https://github.com/Agu1lar/estrutura-chatwoot)
-- [Ponto](https://github.com/Agu1lar/estrutura-ponto)
-- [Automações](https://github.com/Agu1lar/estrutura-automacoes)
+## Em produção
 
-## Projetos
+| Peça | Estado |
+|---|---|
+| [Site](https://github.com/Agu1lar/Site-Acesso-Equipamentos) | No ar em [acessoequipamentos.com.br](https://acessoequipamentos.com.br) |
+| [Acesso Chat](https://github.com/Agu1lar/estrutura-chatwoot) | No ar. Atendimento por WhatsApp. O mapa público não traz conversas. |
+| [ERP](https://github.com/Agu1lar/ERP-Automatizado) | Locação: frota, clientes, manutenção e financeiro |
+| [RAPK](https://github.com/Agu1lar/ProjetoRAPK) | Relatório de manutenção e certificado em campo |
+| [Classificador de fichas](https://github.com/Agu1lar/Classificador-de-Fichas) | OCR da ficha do contrato |
+| [Ponto](https://github.com/Agu1lar/estrutura-ponto) | No ar. O mapa público não traz batidas nem nomes. |
+| [Plataforma tesoura](https://github.com/Agu1lar/plataforma-tesoura) | Protótipo de sensores no cesto |
 
-- [Site Acesso Equipamentos](https://github.com/Agu1lar/Site-Acesso-Equipamentos) — catálogo, orçamento por WhatsApp e painel de leads.
-- [ERP Automatizado](https://github.com/Agu1lar/ERP-Automatizado) — ERP da locação: frota, clientes, manutenção e financeiro.
-- [PHYLUM](https://github.com/Agu1lar/PHYLUM) — agente local no Windows, com aprovação antes de ações sensíveis.
-- [Projeto RAPK](https://github.com/Agu1lar/ProjetoRAPK) — relatórios de manutenção e certificados em PDF.
-- [Classificador de Fichas](https://github.com/Agu1lar/Classificador-de-Fichas) — organiza documentos de contrato por OCR.
-- [Plataforma tesoura](https://github.com/Agu1lar/plataforma-tesoura) — protótipo de sensores e alerta no cesto de uma tesoura.
+O texto institucional, separado do código interno, está em [acesso-institucional](https://github.com/Agu1lar/acesso-institucional).
+
+## Agora
+
+Ponto da equipe e Acesso Chat, os dois em produção.
 
 ## Contato
 
